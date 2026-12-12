@@ -39,7 +39,7 @@ The analysis highlights "Transitional Phases" as critical decision points for ma
 - Environment: Google Colab / Jupyter Notebook.
 
 **Data Source:**
-Public clinical trail dataset from Kaggle, https://www.kaggle.com/datasets/irakozekelly/pharmaceutical-r-and-d-clinical-trial-data-overview?resource=download 
+Public clinical trial dataset from Kaggle, https://www.kaggle.com/datasets/irakozekelly/pharmaceutical-r-and-d-clinical-trial-data-overview?resource=download 
 - The dataset contains approximately 13,700+ records used to analyze enrollment risk patterns and portfolio-level operational trends in clincal trial management.
 
 _A presentation summarizing key findings is included in this repository: Clinical_Trial_R.ppxt_
